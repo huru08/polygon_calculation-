@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <base target="_top">
+    <title>正多角形</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="def.css">
+</head>
+
+<body onload="cal(2.25)">
+
+    <canvas style="position: absolute; left: 50%; margin-left: -150px;" class="zu" width="300" height="300"
+        id="workArea"></canvas>
+    <div id="pointArea">
+        <div style="position:absolute; top: -27px;left: 80px;width: 200px;"><span>正</span><span
+                id="z">2.25</span><span>角形(</span> <span id="n"></span><span> / </span><span id="m"></span><span>角形 )
+            </span></div>
+        <div id="nyuryoku2" class="bar bg-gray"
+            style="background-color:#ffffff; height: 18px; border: 1px solid; border-radius: 10px; top: -3px;   width: 270px; left: -4px;">
+        </div>
+        <div id="point1" style="background-color:#000000 !important;"></div>
+
+        <div id="nyuryoku1" style=" display:none; position:absolute; top:-5px; width:200px; left:20px;">
+            <input id="value1" style="width:140px;" type="number" placeholder="小数点第一位まで" step="0.1">
+            <input type="submit" id="submit" value="確定" onclick="cal2()">
+        </div>
+
+        <div style="position:absolute; top: 27px; width: 260px; font-size: 12px; ">
+            <span id="nn"></span><span> つの頂点を </span><span id="mm"></span><span>つ飛ばしで結んだ図形です。</span>
+        </div>
+        <div style="position:absolute; top: 67px; width: 85px; font-size: 12px; left:10px;"><b>入力方法：</b></div>
+        <div style="position:absolute; top: 87px; width: 85px; font-size: 12px; left:10px;">
+            <input id="radio1" name="radio" type="radio" value="1"><label for="radio1">数値入力</label>
+        </div>
+        <div style="position:absolute; top: 87px; width: 85px; font-size: 12px;  left:160px;">
+            <input id="radio2" name="radio" type="radio" value="2" checked><label for="radio2">バー入力</label>
+        </div>
+    </div>
+
+    <!-- 独自js -->
+    <script src="def.js"></script>
+</body>
+
+</html>

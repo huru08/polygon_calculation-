@@ -1,0 +1,58 @@
+  .bar {
+      top: 6px;
+      left: 7px;
+      width: 210px;
+      height: 4px;
+      z-index: 0;
+      position: absolute;
+      background-color: #afeeee;
+  }
+
+  .bg-gray {
+      background-color: gray !important;
+  }
+
+  #pointArea {
+      left: 20px;
+      width: 200px;
+      height: 25px;
+      position: relative;
+      top: 395px;
+      margin-left: -140px;
+      left: 50%;
+  }
+
+  #point1 {
+      width: 15px;
+      height: 15px;
+      left: 0px;
+      border-radius: 20px;
+      background-color: #ff7f50;
+      padding-right: 5px;
+      position: absolute;
+      z-index: 10;
+  }
+
+  #workArea {
+      animation: Animation 30s infinite;
+  }
+
+  @keyframes Animation {
+      0% {
+          transform: rotate(0deg);
+      }
+
+      100% {
+          transform: rotate(360deg);
+      }
+  }
+
+  @keyframes Animation_return {
+      0% {
+          transform: rotate(180deg);
+      }
+
+      100% {
+          transform: rotate(-180deg);
+      }
+  }
